@@ -23,6 +23,8 @@
 - Firewall should not block the connection
 - App requests microphone permission at runtime
 - Works only on local network (not over internet)
+- Not work from physical device to emulator because it is isolated in a virtual subnet.
+- Work fine from emulator to physical device.
 
 ---
 
